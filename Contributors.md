@@ -170,6 +170,7 @@ OAT
 - [Chemini Newanma](https://github.com/chemini244)
 - Chinmayee 
 - [Chinenye Agu](https://github.com/Drchiagu)
+- NobleChicken97(https://github.com/NobleChicken97)
 - [apoorv_v](https://github.com/apoorvnv)
 - [Chirag Bimali](https://github.com/chirag-bimali)
 - [Choi Doyoun](https://github.com/justjs4evr)
@@ -387,6 +388,7 @@ OAT
 - [Lohith Arcot](https://github.com/LohithArcot)
 - [LoongSir-ME](https://github.com/LoongSir-ME)
 - [Lord-Lucius](https://github.com/Lord-Lucius)
+- [lovebansal0](https://github.com/lovebansal0)
 - [Lottie Judge](https://github.com/lottiejudge-source)
 - [Louwrens Költzow](https://github.com/KoltzowLJ)
 - [Loyd Ngei](https://github.com/LoydNgei)
